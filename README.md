@@ -3,10 +3,10 @@
 Machine learning models to predict COVID-19 mortality using 2020 epidemiological data from Mexico.
 
 ## Overview
-This repository contains the analysis and modeling workflow in `congisp.ipynb` (developed in Google Colab) to explore patient clinical/demographic features and predict mortality outcomes from the 2020 Mexico COVID-19 dataset.
+This repository contains the analysis and modeling workflow in `covid19_mortality_prediction.ipynb` (developed in Google Colab) to explore patient clinical/demographic features and predict mortality outcomes from the 2020 Mexico COVID-19 dataset.
 
 ## Repository Structure
-- `congisp.ipynb` — Main Jupyter/Colab notebook covering data preprocessing, exploratory analysis, model training, and evaluation.
+- `covid19_mortality_prediction.ipynb` — Main Jupyter/Colab notebook covering data preprocessing, exploratory analysis, model training, and evaluation.
 - `README.md` — Project documentation.
 
 ## Data
